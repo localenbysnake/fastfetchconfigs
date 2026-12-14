@@ -1,0 +1,121 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "auto",
+    "width": 20,
+    "source": "~/.config/fastfetch/logo.png"
+  },
+  "modules": [
+    "title",
+    "break",
+  {
+    "type": "custom",
+    "format": "{#bold_light_cyan}╭ Software{#}"
+  },
+  {
+    "type": "os",
+    "key": "├ OS",
+    "keyColor": "light_cyan"
+  },
+
+  {
+    "type": "de",
+    "key": "├ DE",
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "packages",
+    "key": "╰ Packages",
+    "keyColor": "light_cyan"
+  },
+    "break",
+  {
+    "type": "custom",
+    "format": "{#bold_light_cyan}╭ Hardware{#}"
+  },
+  {
+    "type": "board",
+    "key": "├ MOBO",
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "cpu",
+    "key": "├ CPU",
+    "temp": true,
+    "format": "{name} @ {freq-max} {cores-physical}C {cores-logical}T ({temperature})",
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "cpuusage",
+    "key": "│ ╰ Usage",
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "gpu",
+    "key": "├ GPU",
+    "driverSpecific": true,
+    "temp": true,
+    "format": "{name} @ {frequency} ({core-usage-num}, {temperature})",
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "gpu",
+    "driverSpecific": true,
+    "key": "│ ╰ VRAM",
+    "format": "{dedicated-used} / {dedicated-total} ({dedicated-percentage-num})",
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "disk",
+    "hideFolders": "",
+    "key": "├ Disk ({mountpoint-link})",
+    "format": "{?name}{name} | {?}{size-used} / {size-total} ({size-percentage})",
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "memory",
+    "key": "├ RAM",
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "swap",
+    "key": "╰ ╰ SWAP",
+    "keyColor": "light_cyan"
+  },
+    "break",
+  {
+    "type": "localip",
+    "key": " ",
+    "keyWidth": 0,
+    "format": "{#bold_light_cyan}╭ Network{#}"
+  },
+  {
+    "type": "localip",
+    "key": "├ Local IP",
+    "condition": { "succeeded": true },
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "wifi",
+    "key": "├ Wi-Fi",
+    "condition": { "succeeded": true },
+    "format": "{ssid} ({signal-quality})",
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "netio",
+    "key": "╰ I/O",
+    "condition": { "succeeded": true },
+    "keyColor": "light_cyan"
+  },
+  {
+    "type": "break",
+    "condition": { "succeeded": true }
+  },
+  {
+    "type": "colors",
+    "symbol": "circle"
+  },
+    "break"
+  ]
+}
